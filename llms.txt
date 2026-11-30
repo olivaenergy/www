@@ -1,0 +1,37 @@
+# Oliva Energy
+
+> Oliva Energy optimaliseert achter de meter vanuit een systeembenadering. Vanaf de hoofdaansluiting sturen we zon, batterijen, laadpalen, warmtepompen, koeling en procesinstallaties als één systeem, binnen de netaansluiting die een bedrijf al heeft. Zo kunnen bedrijven elektrificeren en van het gas af, ook als het net vol zit.
+
+Oliva Energy is opgericht in 2023 en gevestigd in Zierikzee (Gouwepoort 1, 4301 RZ). Oliva is actief in heel Nederland en België. Het team komt uit de energie- en installatiesector. Meer dan 100 systemen zijn live. Op elke locatie stuurt een Flexbox met een industriële PLCnext-controller van Phoenix Contact. De sturing is merkonafhankelijk (Modbus, OCPP, SunSpec, PLC en API) en werkt lokaal door als internet wegvalt. Oliva doet de E-kant: elektrotechnische engineering, inregeling en sturing. De installatie gebeurt door vaste partners of de eigen installateur van de klant.
+
+Werkwijze: scan en adviesrapport (gratis, no cure no pay), daarna ontwerp, installatie en doorlopende sturing met realtime inzicht, alerts en maandrapportage in het portaal.
+
+Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. English version of the site: https://www.olivaenergy.nl/en/ Laat een project doorrekenen via https://www.olivaenergy.nl/#doorrekenen
+
+## Projecten
+
+- [De Hoop Pekso](https://www.olivaenergy.nl/project-pekso.html): Prefab vloerenfabriek. 1.800 zonnepanelen, 320 PVT-panelen en twee warmtepompen voor de droogkamers gestuurd als één systeem. Ongeveer 60.000 m³ minder gas en meer dan 100 ton minder CO2 per jaar, zonder netverzwaring. Met Saman Groep Projecten en R&R Systems.
+- [De Schouwse Valleien](https://www.olivaenergy.nl/project-schouwse-valleien.html): Vakantiepark in Burgh-Haamstede. 135 gasloze woningen, het centrum en alle laadpalen op één aansluiting van 3x200 A (circa 140 kVA) in plaats van circa 1.800 kVA zonder sturing. 14 batterijen, circa 50 omvormers, laadpalen en warmtepompen in één systeem.
+- [Laadplein Midden-Nederland](https://www.olivaenergy.nl/project-laadplein.html): Zestien laadpunten erbij op dezelfde aansluiting, met slim laden en een batterij voor de ochtendpiek.
+
+## Sectoren en partners
+
+- [Beton en prefab](https://www.olivaenergy.nl/beton.html): Droogkamers en uitharding van het gas af, binnen de bestaande aansluiting.
+- [Voor installateurs, warmtepartners en adviseurs](https://www.olivaenergy.nl/voor-installateurs.html): Samenwerken op projecten die vastlopen op de aansluiting. Oliva doet de E-kant, de partner installeert.
+
+## Kennisbank
+
+- [Energiewetgeving 2027 en verder](https://www.olivaenergy.nl/artikel-energiewetgeving-2027.html): Energiebelasting, ETS2, bijmengplicht en tijdsafhankelijke nettarieven, en hoe een bedrijf hybride van het gas af gaat.
+- [Dynamische nettarieven](https://www.olivaenergy.nl/artikel-dynamische-nettarieven.html): Wat tijdsafhankelijke nettarieven betekenen voor de energiekosten van bedrijven.
+- [Wat is netcongestie?](https://www.olivaenergy.nl/artikel-netcongestie.html): Oorzaken, gevolgen en oplossingen voor bedrijven.
+- [Wat is een energiehub?](https://www.olivaenergy.nl/artikel-energy-hub.html): Samen energie delen en sturen op een bedrijventerrein.
+- [Industriële flexibiliteit](https://www.olivaenergy.nl/flexibiliteit.html): Flexibiliteit van industriële processen voorspelbaar en verhandelbaar maken.
+- [Energieflexibiliteit als verdienmodel](https://www.olivaenergy.nl/artikel-energieflexibiliteit.html): Hoe flexibiliteit in zon, batterij of proces waarde krijgt op de energiemarkt.
+- [Datacenters en netcongestie](https://www.olivaenergy.nl/artikel-datacenters-netcongestie.html): Waar het piekprobleem op het net echt zit.
+- [Stedelijke groei en het stroomnet](https://www.olivaenergy.nl/artikel-stedelijke-groei-energie.html): Waarom nieuwe wijken en bedrijventerreinen op netcapaciteit stuiten.
+- [Terugkerende omzet voor installateurs](https://www.olivaenergy.nl/artikel-recurring-omzet.html): Energiemonitoring en sturing als doorlopende dienst.
+- [Alle artikelen](https://www.olivaenergy.nl/kennisbank.html)
+
+## Optioneel
+
+- [Privacybeleid](https://www.olivaenergy.nl/privacy.html)
