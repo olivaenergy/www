@@ -17,27 +17,31 @@
   function showBanner() {
     var style = document.createElement('style');
     style.textContent =
-      '#oliva-cookie{position:fixed;bottom:0;left:0;right:0;background:#14261C;color:rgba(255,255,255,.9);padding:1rem 5vw;z-index:9999;box-shadow:0 -4px 24px rgba(0,0,0,.3);}' +
-      '.oliva-cookie-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;justify-content:space-between;}' +
-      '.oliva-cookie-inner p{margin:0;font-family:Lato,sans-serif;font-size:.875rem;color:rgba(255,255,255,.85);line-height:1.5;}' +
-      '.oliva-cookie-inner a{color:#8fcb5a;text-decoration:underline;}' +
-      '.oliva-cookie-btns{display:flex;gap:.75rem;flex-shrink:0;}' +
-      '.oliva-btn-accept{background:#06752E;color:#fff;border:none;padding:.5rem 1.25rem;border-radius:6px;font-family:Lato,sans-serif;font-size:.875rem;font-weight:700;cursor:pointer;white-space:nowrap;}' +
-      '.oliva-btn-accept:hover{background:#5d951a;}' +
-      '.oliva-btn-decline{background:transparent;color:rgba(255,255,255,.7);border:1.5px solid rgba(255,255,255,.3);padding:.5rem 1.25rem;border-radius:6px;font-family:Lato,sans-serif;font-size:.875rem;font-weight:600;cursor:pointer;white-space:nowrap;}' +
-      '.oliva-btn-decline:hover{color:#fff;border-color:rgba(255,255,255,.6);}';
+      '#oliva-cookie{position:fixed;left:16px;bottom:16px;width:min(540px,calc(100% - 32px));display:flex;align-items:center;gap:14px;background:#14261C;color:#EDF5E1;padding:10px 12px 10px 16px;z-index:9999;border:1px solid rgba(237,245,225,.22);}' +
+      '#oliva-cookie p{margin:0;flex:1;font-family:Lato,sans-serif;font-size:.8125rem;line-height:1.4;color:#EDF5E1;}' +
+      '#oliva-cookie a{color:#EDF5E1;text-decoration:underline;text-underline-offset:2px;}' +
+      '.oliva-cookie-btns{display:flex;gap:6px;flex-shrink:0;}' +
+      '.oliva-cookie-btns button{font-family:Lato,sans-serif;font-size:.8125rem;font-weight:700;padding:7px 11px;cursor:pointer;border-radius:0;white-space:nowrap;}' +
+      '.oliva-btn-accept{background:#EDF5E1;color:#14261C;border:1px solid #EDF5E1;}' +
+      '.oliva-btn-accept:hover{background:#fff;}' +
+      '.oliva-btn-decline{background:transparent;color:#EDF5E1;border:1px solid rgba(237,245,225,.5);}' +
+      '.oliva-btn-decline:hover{border-color:#EDF5E1;}' +
+      '#oliva-cookie button:focus-visible{outline:2px solid #5D951A;outline-offset:2px;}' +
+      '@media (max-width:560px){#oliva-cookie{left:8px;bottom:8px;width:calc(100% - 16px);flex-wrap:wrap;gap:8px;padding:10px 12px;}#oliva-cookie p{flex-basis:100%;}.oliva-cookie-btns{width:100%;}.oliva-cookie-btns button{flex:1;}}';
     document.head.appendChild(style);
 
     var banner = document.createElement('div');
     banner.id = 'oliva-cookie';
+    banner.setAttribute('role', 'region');
+    var EN = document.documentElement.lang === 'en';
+    banner.setAttribute('aria-label', 'Cookies');
     banner.innerHTML =
-      '<div class="oliva-cookie-inner">' +
-      '<p>Wij gebruiken analytische cookies om bezoekersgedrag te meten en de website te verbeteren. ' +
-      'Lees ons <a href="privacy.html">privacybeleid</a> voor meer informatie.</p>' +
+      (EN ? '<p>We use analytics cookies to improve the site. More in our <a href="/en/privacy.html">privacy policy</a>.</p>'
+          : '<p>We gebruiken analytische cookies om de site te verbeteren. Meer in ons <a href="/privacy.html">privacybeleid</a>.</p>') +
       '<div class="oliva-cookie-btns">' +
-      '<button class="oliva-btn-accept">Accepteer cookies</button>' +
-      '<button class="oliva-btn-decline">Alleen noodzakelijk</button>' +
-      '</div></div>';
+      '<button type="button" class="oliva-btn-accept">' + (EN ? 'Accept' : 'Akkoord') + '</button>' +
+      '<button type="button" class="oliva-btn-decline">' + (EN ? 'Necessary only' : 'Alleen noodzakelijk') + '</button>' +
+      '</div>';
     document.body.appendChild(banner);
 
     banner.querySelector('.oliva-btn-accept').addEventListener('click', function () {
