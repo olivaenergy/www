@@ -2,11 +2,11 @@
 
 > Oliva Energy optimaliseert achter de meter vanuit een systeembenadering. Vanaf de hoofdaansluiting sturen we zon, batterijen, laadpalen, warmtepompen, koeling en procesinstallaties als één systeem, binnen de netaansluiting die een bedrijf al heeft. Zo kunnen bedrijven elektrificeren en van het gas af, ook als het net vol zit.
 
-Oliva Energy is opgericht in 2023 en gevestigd in Zierikzee (Gouwepoort 1, 4301 RZ). Oliva is actief in heel Nederland en België. Het team komt uit de energie- en installatiesector. Meer dan 100 systemen zijn live. Op elke locatie stuurt een Flexbox met een industriële PLCnext-controller van Phoenix Contact. De sturing is merkonafhankelijk (Modbus, OCPP, SunSpec, PLC en API) en werkt lokaal door als internet wegvalt. Oliva doet de E-kant: elektrotechnische engineering, inregeling en sturing. De installatie gebeurt door vaste partners of de eigen installateur van de klant.
+Oliva Energy is opgericht in 2023 en gevestigd in Zierikzee (Gouwepoort 1, 4301 RZ). Oliva is actief in heel Nederland en België. Het team komt uit de energie- en installatiesector. Meer dan 100 systemen zijn live. Op elke locatie stuurt een Flexbox met een industriële PLCnext-controller van Phoenix Contact. De sturing is merkonafhankelijk (Modbus, OCPP, SunSpec, PLC en API) en werkt lokaal door als internet wegvalt. Oliva doet de elektrotechnische engineering, de inregeling en de sturing. De installatie gebeurt door vaste partners of de eigen installateur van de klant.
 
 Werkwijze: scan en adviesrapport (gratis, no cure no pay), daarna ontwerp, installatie en doorlopende sturing met realtime inzicht, alerts en maandrapportage in het portaal.
 
-Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. English version of the site: https://www.olivaenergy.nl/en/ Laat een project doorrekenen via https://www.olivaenergy.nl/#doorrekenen
+Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. The site is also available in English (https://www.olivaenergy.nl/en/), German (https://www.olivaenergy.nl/de/), French (https://www.olivaenergy.nl/fr/) and Finnish (https://www.olivaenergy.nl/fi/). Laat een project doorrekenen via https://www.olivaenergy.nl/#doorrekenen
 
 ## Projecten
 
@@ -17,7 +17,7 @@ Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. English version of the 
 ## Sectoren en partners
 
 - [Beton en prefab](https://www.olivaenergy.nl/beton.html): Droogkamers en uitharding van het gas af, binnen de bestaande aansluiting.
-- [Voor installateurs, warmtepartners en adviseurs](https://www.olivaenergy.nl/voor-installateurs.html): Samenwerken op projecten die vastlopen op de aansluiting. Oliva doet de E-kant, de partner installeert.
+- [Voor E- en W-installateurs en adviseurs](https://www.olivaenergy.nl/voor-installateurs.html): Samenwerken op projecten die vastlopen op de aansluiting. Oliva doet de elektrotechnische engineering en de sturing, de partner installeert.
 
 ## Kennisbank
 

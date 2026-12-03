@@ -33,14 +33,20 @@
     var banner = document.createElement('div');
     banner.id = 'oliva-cookie';
     banner.setAttribute('role', 'region');
-    var EN = document.documentElement.lang === 'en';
+    var T = {
+      nl: ['We gebruiken analytische cookies om de site te verbeteren. Meer in ons', '/privacy.html', 'privacybeleid', 'Akkoord', 'Alleen noodzakelijk'],
+      en: ['We use analytics cookies to improve the site. More in our', '/en/privacy.html', 'privacy policy', 'Accept', 'Necessary only'],
+      de: ['Wir verwenden Analyse-Cookies, um die Website zu verbessern. Mehr in unserer', '/de/privacy.html', 'Datenschutzerklärung', 'Akzeptieren', 'Nur notwendige'],
+      fr: ['Nous utilisons des cookies analytiques pour améliorer le site. Plus d’informations dans notre', '/fr/privacy.html', 'politique de confidentialité', 'Accepter', 'Nécessaires uniquement'],
+      fi: ['Käytämme analytiikkaevästeitä sivuston parantamiseen. Lisätietoja', '/fi/privacy.html', 'tietosuojaselosteessa', 'Hyväksy', 'Vain välttämättömät']
+    }[document.documentElement.lang] || null;
+    if (!T) T = ['We gebruiken analytische cookies om de site te verbeteren. Meer in ons', '/privacy.html', 'privacybeleid', 'Akkoord', 'Alleen noodzakelijk'];
     banner.setAttribute('aria-label', 'Cookies');
     banner.innerHTML =
-      (EN ? '<p>We use analytics cookies to improve the site. More in our <a href="/en/privacy.html">privacy policy</a>.</p>'
-          : '<p>We gebruiken analytische cookies om de site te verbeteren. Meer in ons <a href="/privacy.html">privacybeleid</a>.</p>') +
+      '<p>' + T[0] + ' <a href="' + T[1] + '">' + T[2] + '</a>.</p>' +
       '<div class="oliva-cookie-btns">' +
-      '<button type="button" class="oliva-btn-accept">' + (EN ? 'Accept' : 'Akkoord') + '</button>' +
-      '<button type="button" class="oliva-btn-decline">' + (EN ? 'Necessary only' : 'Alleen noodzakelijk') + '</button>' +
+      '<button type="button" class="oliva-btn-accept">' + T[3] + '</button>' +
+      '<button type="button" class="oliva-btn-decline">' + T[4] + '</button>' +
       '</div>';
     document.body.appendChild(banner);
 

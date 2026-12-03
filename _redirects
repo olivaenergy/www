@@ -23,4 +23,10 @@ https://olivaenergy.nl/nl/startpagina/ https://olivaenergy.nl/ 301!
 /.DS_Store /404.html 404!
 /lang/* /404.html 404!
 /en/beton /en/beton.html 301
+/de/beton /de/beton.html 301
+/fr/beton /fr/beton.html 301
+/fi/beton /fi/beton.html 301
 /en/* /en/404.html 404
+/de/* /de/404.html 404
+/fr/* /fr/404.html 404
+/fi/* /fi/404.html 404
