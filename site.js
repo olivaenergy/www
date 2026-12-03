@@ -1,7 +1,7 @@
 /* Oliva Energy: menu op kleine schermen */
 (function () {
-  var en = document.documentElement.lang === 'en';
-  var OPEN = en ? 'Open menu' : 'Menu openen', DICHT = en ? 'Close menu' : 'Menu sluiten';
+  var L = { nl: ['Menu openen', 'Menu sluiten'], en: ['Open menu', 'Close menu'], de: ['Menü öffnen', 'Menü schließen'], fr: ['Ouvrir le menu', 'Fermer le menu'], fi: ['Avaa valikko', 'Sulje valikko'] }[document.documentElement.lang] || ['Menu openen', 'Menu sluiten'];
+  var OPEN = L[0], DICHT = L[1];
   var knop = document.querySelector('.menu-knop');
   var menu = document.getElementById('menu');
   if (!knop || !menu) return;

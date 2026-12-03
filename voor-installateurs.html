@@ -3,20 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Voor installateurs, warmtepartners en adviseurs | Oliva Energy</title>
-  <meta name="description" content="Samen meer projecten, ook als het net vol zit. Oliva doet de E-kant: elektrotechnische engineering en sturing. Jij installeert.">
+  <title>Voor E- en W-installateurs en adviseurs | Oliva Energy</title>
+  <meta name="description" content="Samen meer projecten, ook als het net vol zit. Oliva doet de elektrotechnische engineering en de sturing. Jij installeert.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.olivaenergy.nl/voor-installateurs.html">
   <link rel="alternate" hreflang="nl" href="https://www.olivaenergy.nl/voor-installateurs.html">
   <link rel="alternate" hreflang="en" href="https://www.olivaenergy.nl/en/voor-installateurs.html">
+  <link rel="alternate" hreflang="de" href="https://www.olivaenergy.nl/de/voor-installateurs.html">
+  <link rel="alternate" hreflang="fr" href="https://www.olivaenergy.nl/fr/voor-installateurs.html">
+  <link rel="alternate" hreflang="fi" href="https://www.olivaenergy.nl/fi/voor-installateurs.html">
   <link rel="alternate" hreflang="x-default" href="https://www.olivaenergy.nl/voor-installateurs.html">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.olivaenergy.nl/voor-installateurs.html">
-  <meta property="og:title" content="Voor installateurs, warmtepartners en adviseurs | Oliva Energy">
-  <meta property="og:description" content="Samen meer projecten, ook als het net vol zit. Oliva doet de E-kant: elektrotechnische engineering en sturing. Jij installeert.">
+  <meta property="og:title" content="Voor E- en W-installateurs en adviseurs | Oliva Energy">
+  <meta property="og:description" content="Samen meer projecten, ook als het net vol zit. Oliva doet de elektrotechnische engineering en de sturing. Jij installeert.">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="Oliva Energy">
-  <meta property="og:image" content="https://www.olivaenergy.nl/og-social.jpeg">
+  <meta property="og:image" content="https://www.olivaenergy.nl/og/nl/voor-installateurs.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Voor E- en W-installateurs en adviseurs">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#14261C">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -24,8 +30,8 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=2026113002">
-  <script src="cookie-consent.js?v=2026113002" defer></script>
+  <link rel="stylesheet" href="site.css?v=2026120308">
+  <script src="cookie-consent.js?v=2026120308" defer></script>
   <style>
     .som { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(16px, 2.4vw, 32px); align-items: stretch; margin-top: clamp(40px, 5vw, 64px); }
     .som-deel { border-top: 3px solid var(--groen-donker); padding-top: 22px; }
@@ -38,6 +44,30 @@
     .voor-wie { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 48px); margin-top: clamp(36px, 4vw, 56px); }
     .voor-wie > div { border-top: 1px solid var(--lijn); padding-top: 20px; }
     .voor-wie p { margin-top: 8px; }
+    .pakketten-wrap { margin-top: clamp(32px, 4vw, 48px); overflow-x: auto; }
+    .pakketten { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+    .pakketten th, .pakketten td { padding: 12px 16px; border-bottom: 1px solid var(--lijn-donker); text-align: center; vertical-align: middle; }
+    .pakketten tbody th { text-align: left; font-weight: 400; color: var(--tekst-op-donker); width: 50%; }
+    .pakketten thead th { vertical-align: bottom; padding-bottom: 16px; border-bottom: 1px solid var(--tekst-op-donker); }
+    .pakketten thead th:first-child { text-align: left; }
+    .pakketten td:last-child, .pakketten thead th:last-child { background: rgba(237, 245, 225, .07); }
+    .pakketten .kolomkop { font-size: .8125rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--groen-tint); }
+    .pakketten .pakket { display: block; font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--wit); }
+    .pakketten .pakket-sub { display: block; margin-top: 4px; font-size: .8125rem; font-weight: 400; color: var(--tekst-op-donker); }
+    .pakketten .ja { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--groen-licht); color: var(--wit); }
+    .pakketten .ja svg { width: 14px; height: 14px; }
+    .pakketten .nee { color: var(--tekst-op-donker); opacity: .6; }
+    .pakketten tr.alleen-systems th, .pakketten tr.alleen-systems td { border-top: 1px dashed var(--tekst-op-donker); }
+    .pakketten tr.live th, .pakketten tr.live td { font-weight: 700; color: var(--wit); border-bottom: 0; }
+    .pakketten-noot { margin-top: 20px; padding: 14px 18px; border: 1px solid var(--lijn-donker); color: var(--wit); font-weight: 700; text-align: center; }
+    @media (max-width: 600px) {
+      .pakketten { table-layout: fixed; font-size: .875rem; }
+      .pakketten th, .pakketten td { padding: 10px 6px; overflow-wrap: break-word; hyphens: auto; }
+      .pakketten thead th:first-child, .pakketten tbody th { width: 50%; }
+      .pakketten .kolomkop { font-size: .6875rem; letter-spacing: .03em; }
+      .pakketten .pakket { font-size: 1rem; }
+      .pakketten .pakket-sub { font-size: .75rem; }
+    }
     .niveaus { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: clamp(32px, 4vw, 48px); border: 1px solid var(--lijn-donker); }
     .niveau { padding: clamp(24px, 3vw, 36px); }
     .niveau + .niveau { border-left: 1px solid var(--lijn-donker); }
@@ -55,9 +85,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Samenwerking voor installateurs, warmtepartners en energieadviseurs",
+  "name": "Samenwerking voor E- en W-installateurs en energieadviseurs",
   "serviceType": "Elektrotechnische engineering en energiesturing achter de meter",
-  "description": "Samen meer projecten, ook als het net vol zit. Oliva doet de E-kant: elektrotechnische engineering en sturing. Jij installeert.",
+  "description": "Samen meer projecten, ook als het net vol zit. Oliva doet de elektrotechnische engineering en de sturing. Jij installeert.",
   "url": "https://www.olivaenergy.nl/voor-installateurs.html",
   "provider": {
     "@type": "Organization",
@@ -70,7 +100,7 @@
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "Installateurs, warmtepartners en energieadviseurs"
+    "audienceType": "E- en W-installateurs en energieadviseurs"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -121,6 +151,15 @@
   <symbol id="pijl" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
 </svg>
 
+<!-- taalbalk -->
+<div class="bovenbalk">
+  <div class="wrap">
+    <a class="bb-tel" href="tel:+31850050440">085 0050 440</a>
+    <a class="bb-inlog" href="https://portal.oliva.energy/login">Inloggen</a>
+    <nav class="talen" aria-label="Taal"><ul><li><a href="/voor-installateurs.html" hreflang="nl" lang="nl" title="Nederlands" aria-current="page">NL</a></li><li><a href="/en/voor-installateurs.html" hreflang="en" lang="en" title="English">EN</a></li><li><a href="/de/voor-installateurs.html" hreflang="de" lang="de" title="Deutsch">DE</a></li><li><a href="/fr/voor-installateurs.html" hreflang="fr" lang="fr" title="Français">FR</a></li><li><a href="/fi/voor-installateurs.html" hreflang="fi" lang="fi" title="Suomi">FI</a></li></ul></nav>
+  </div>
+</div>
+<!-- /taalbalk -->
 <header class="kop">
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Oliva Energy, naar de homepage"><img src="oliva-logo.png" alt="Oliva Energy" width="85" height="40"></a>
@@ -132,12 +171,8 @@
         <li><a href="voor-installateurs.html">Partners</a></li>
         <li><a href="kennisbank.html">Kennisbank</a></li>
         <li class="alleen-menu"><a href="https://portal.oliva.energy/login">Inloggen</a></li>
-        <li class="alleen-menu"><a href="/en/voor-installateurs.html" hreflang="en" lang="en">English</a></li>
       </ul>
     </nav>
-    <a class="taal" href="/en/voor-installateurs.html" hreflang="en" lang="en">EN</a>
-    <a class="inlog" href="https://portal.oliva.energy/login">Inloggen</a>
-    <a class="tel" href="tel:+31850050440">085 0050 440</a>
     <a class="knop knop-primair knop-kop" href="index.html#doorrekenen">Doorrekenen</a>
     <button class="menu-knop" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu openen">
       <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 8h20M4 14h20M4 20h20" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>
@@ -152,7 +187,7 @@
       <div class="paneel">
         <ol class="kruimel" aria-label="Kruimelpad"><li><a href="index.html">Home</a></li><li aria-current="page">Partners</li></ol>
         <h1 id="titel">Samen meer projecten, ook als het net vol zit.</h1>
-        <p class="inleiding">Voor installateurs, warmtepartners en energieadviseurs. Oliva doet altijd de E-kant: elektrotechnische engineering en sturing. Jij installeert. Je krijgt een betrouwbare partner die je ondersteunt en zegt waar het op staat.</p>
+        <p class="inleiding">Voor E- en W-installateurs en energieadviseurs. Oliva doet de elektrotechnische engineering en de sturing. Jij installeert. Je krijgt een betrouwbare partner die je ondersteunt en zegt waar het op staat.</p>
         <a class="knop knop-licht" href="mailto:michiel.aandewiel@olivaenergy.nl?subject=Live%20demo%20Oliva">Plan een live demo <svg aria-hidden="true"><use href="#pijl"/></svg></a>
       </div>
     </div>
@@ -178,8 +213,8 @@
     <div class="wrap">
       <div class="sectie-kop"><h2 id="wie-titel">Voor wie</h2></div>
       <div class="voor-wie">
-        <div><h3>Warmtepartners</h3><p>Je plaatst warmtepompen, e-boilers of PVT naast de bestaande gasketel. Oliva laat de duurzame bron draaien als er ruimte op de aansluiting is en die bron goedkoper is. Anders draait de gasketel.</p></div>
-        <div><h3>Installateurs</h3><p>Zon, batterijen, laadpalen en elektrotechniek. Oliva stuurt het geheel en zorgt dat het binnen de aansluiting blijft, merkonafhankelijk.</p></div>
+        <div><h3>W-installateurs</h3><p>Je plaatst warmtepompen, e-boilers of PVT naast de bestaande gasketel. Oliva laat de duurzame bron draaien als er ruimte op de aansluiting is en die bron goedkoper is. Anders draait de gasketel.</p></div>
+        <div><h3>E-installateurs</h3><p>Zon, batterijen, laadpalen en elektrotechniek. Oliva stuurt het geheel en zorgt dat het binnen de aansluiting blijft, merkonafhankelijk.</p></div>
         <div><h3>Energieadviseurs</h3><p>Met de Energiescan laat je zien welke regels op je klant afkomen, wat sturing oplevert en welke subsidies er zijn.</p></div>
       </div>
     </div>
@@ -191,10 +226,26 @@
         <h2 id="niveau-titel">Eén platform. Begin met Care, groei door naar Systems.</h2>
         <p style="color:var(--wit)">Hetzelfde platform, twee instapniveaus. Je kiest wat bij het project past, en groeit mee als de klant uitbreidt.</p>
       </div>
-      <div class="niveaus">
-        <div class="niveau"><h3>Care</h3><p>Plug-and-play voor standaardprojecten. De Flexbox is binnen één dag actief, met realtime inzicht per asset, alerts en maandrapportages in het portaal.</p></div>
-        <div class="niveau"><h3>Systems</h3><p>Maatwerk voor complexe locaties: warmte, koeling en proces meesturen, van mkb tot fabriek en vakantiepark. Met E-engineering op maat.</p></div>
+      <div class="pakketten-wrap">
+        <table class="pakketten">
+          <thead>
+            <tr><th scope="col"><span class="kolomkop">Wat zit erin</span></th><th scope="col"><span class="pakket">Oliva Care</span><span class="pakket-sub">Plug-and-play, voor standaardprojecten</span></th><th scope="col"><span class="pakket">Oliva Systems</span><span class="pakket-sub">Maatwerk, voor complexe locaties</span></th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Flexbox en portaal</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Zon, batterij en laadpalen in één sturing</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Terugleverbegrenzing, curtailment en piekbewaking</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Monitoring en maandrapportages</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Hybride warmte en koeling</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">E-engineering, inregeling en oplevering door Oliva</th><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr class="alleen-systems"><th scope="row">Droog- en batchprocessen</th><td><span class="nee" role="img" aria-label="Nee">–</span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Koppeling op PLC, 0-10V, Modbus of DALI</th><td><span class="nee" role="img" aria-label="Nee">–</span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr><th scope="row">Haalbaarheidsscan en businesscase</th><td><span class="nee" role="img" aria-label="Nee">–</span></td><td><span class="ja" role="img" aria-label="Ja"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></td></tr>
+            <tr class="live"><th scope="row">Live</th><td>binnen één dag</td><td>per project, na de scan</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="pakketten-noot">Dezelfde software, dezelfde Flexbox en één portaal: begin met Care, groei door naar Systems wanneer nodig.</p>
       <ul class="feiten">
         <li><strong>Industriële controller</strong><span>PLCnext van Phoenix Contact in elke Flexbox</span></li>
         <li><strong>Merkonafhankelijk</strong><span>Modbus, OCPP, SunSpec, 0-10V, DALI, PLC en API</span></li>
@@ -297,6 +348,6 @@
   </div>
 </footer>
 
-<script src="site.js?v=2026113002" defer></script>
+<script src="site.js?v=2026120308" defer></script>
 </body>
 </html>
