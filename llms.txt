@@ -6,32 +6,32 @@ Oliva Energy is opgericht in 2023 en gevestigd in Zierikzee (Gouwepoort 1, 4301 
 
 Werkwijze: scan en adviesrapport (gratis, no cure no pay), daarna ontwerp, installatie en doorlopende sturing met realtime inzicht, alerts en maandrapportage in het portaal.
 
-Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. The site is also available in English (https://www.olivaenergy.nl/en/), German (https://www.olivaenergy.nl/de/), French (https://www.olivaenergy.nl/fr/) and Finnish (https://www.olivaenergy.nl/fi/). Laat een project doorrekenen via https://www.olivaenergy.nl/#doorrekenen
+Contact: 085 0050 440, michiel.aandewiel@olivaenergy.nl. The site is also available in English (https://olivaenergy.nl/en/), German (https://olivaenergy.nl/de/), French (https://olivaenergy.nl/fr/) and Finnish (https://olivaenergy.nl/fi/). Laat een project doorrekenen via https://olivaenergy.nl/#doorrekenen
 
 ## Projecten
 
-- [De Hoop Pekso](https://www.olivaenergy.nl/project-pekso.html): Prefab vloerenfabriek. 1.800 zonnepanelen, 320 PVT-panelen en twee warmtepompen voor de droogkamers gestuurd als één systeem. Ongeveer 60.000 m³ minder gas en meer dan 100 ton minder CO2 per jaar, zonder netverzwaring. Met Saman Groep Projecten en R&R Systems.
-- [De Schouwse Valleien](https://www.olivaenergy.nl/project-schouwse-valleien.html): Vakantiepark in Burgh-Haamstede. 135 gasloze woningen, het centrum en alle laadpalen op één aansluiting van 3x200 A (circa 140 kVA) in plaats van circa 1.800 kVA zonder sturing. 14 batterijen, circa 50 omvormers, laadpalen en warmtepompen in één systeem.
-- [Laadplein Midden-Nederland](https://www.olivaenergy.nl/project-laadplein.html): Zestien laadpunten erbij op dezelfde aansluiting, met slim laden en een batterij voor de ochtendpiek.
+- [De Hoop Pekso](https://olivaenergy.nl/project-pekso.html): Prefab vloerenfabriek. 1.800 zonnepanelen, 320 PVT-panelen en twee warmtepompen voor de droogkamers gestuurd als één systeem. Ongeveer 60.000 m³ minder gas en meer dan 100 ton minder CO2 per jaar, zonder netverzwaring. Met Saman Groep Projecten en R&R Systems.
+- [De Schouwse Valleien](https://olivaenergy.nl/project-schouwse-valleien.html): Vakantiepark in Burgh-Haamstede. 135 gasloze woningen, het centrum en alle laadpalen op één aansluiting van 3x200 A (circa 140 kVA) in plaats van circa 1.800 kVA zonder sturing. 14 batterijen, circa 50 omvormers, laadpalen en warmtepompen in één systeem.
+- [Laadplein Midden-Nederland](https://olivaenergy.nl/project-laadplein.html): Zestien laadpunten erbij op dezelfde aansluiting, met slim laden en een batterij voor de ochtendpiek.
 
 ## Sectoren en partners
 
-- [Beton en prefab](https://www.olivaenergy.nl/beton.html): Droogkamers en uitharding van het gas af, binnen de bestaande aansluiting.
-- [Voor E- en W-installateurs en adviseurs](https://www.olivaenergy.nl/voor-installateurs.html): Samenwerken op projecten die vastlopen op de aansluiting. Oliva doet de elektrotechnische engineering en de sturing, de partner installeert.
+- [Beton en prefab](https://olivaenergy.nl/beton.html): Droogkamers en uitharding van het gas af, binnen de bestaande aansluiting.
+- [Voor E- en W-installateurs en adviseurs](https://olivaenergy.nl/voor-installateurs.html): Samenwerken op projecten die vastlopen op de aansluiting. Oliva doet de elektrotechnische engineering en de sturing, de partner installeert.
 
 ## Kennisbank
 
-- [Energiewetgeving 2027 en verder](https://www.olivaenergy.nl/artikel-energiewetgeving-2027.html): Energiebelasting, ETS2, bijmengplicht en tijdsafhankelijke nettarieven, en hoe een bedrijf hybride van het gas af gaat.
-- [Dynamische nettarieven](https://www.olivaenergy.nl/artikel-dynamische-nettarieven.html): Wat tijdsafhankelijke nettarieven betekenen voor de energiekosten van bedrijven.
-- [Wat is netcongestie?](https://www.olivaenergy.nl/artikel-netcongestie.html): Oorzaken, gevolgen en oplossingen voor bedrijven.
-- [Wat is een energiehub?](https://www.olivaenergy.nl/artikel-energy-hub.html): Samen energie delen en sturen op een bedrijventerrein.
-- [Industriële flexibiliteit](https://www.olivaenergy.nl/flexibiliteit.html): Flexibiliteit van industriële processen voorspelbaar en verhandelbaar maken.
-- [Energieflexibiliteit als verdienmodel](https://www.olivaenergy.nl/artikel-energieflexibiliteit.html): Hoe flexibiliteit in zon, batterij of proces waarde krijgt op de energiemarkt.
-- [Datacenters en netcongestie](https://www.olivaenergy.nl/artikel-datacenters-netcongestie.html): Waar het piekprobleem op het net echt zit.
-- [Stedelijke groei en het stroomnet](https://www.olivaenergy.nl/artikel-stedelijke-groei-energie.html): Waarom nieuwe wijken en bedrijventerreinen op netcapaciteit stuiten.
-- [Terugkerende omzet voor installateurs](https://www.olivaenergy.nl/artikel-recurring-omzet.html): Energiemonitoring en sturing als doorlopende dienst.
-- [Alle artikelen](https://www.olivaenergy.nl/kennisbank.html)
+- [Energiewetgeving 2027 en verder](https://olivaenergy.nl/artikel-energiewetgeving-2027.html): Energiebelasting, ETS2, bijmengplicht en tijdsafhankelijke nettarieven, en hoe een bedrijf hybride van het gas af gaat.
+- [Dynamische nettarieven](https://olivaenergy.nl/artikel-dynamische-nettarieven.html): Wat tijdsafhankelijke nettarieven betekenen voor de energiekosten van bedrijven.
+- [Wat is netcongestie?](https://olivaenergy.nl/artikel-netcongestie.html): Oorzaken, gevolgen en oplossingen voor bedrijven.
+- [Wat is een energiehub?](https://olivaenergy.nl/artikel-energy-hub.html): Samen energie delen en sturen op een bedrijventerrein.
+- [Industriële flexibiliteit](https://olivaenergy.nl/flexibiliteit.html): Flexibiliteit van industriële processen voorspelbaar en verhandelbaar maken.
+- [Energieflexibiliteit als verdienmodel](https://olivaenergy.nl/artikel-energieflexibiliteit.html): Hoe flexibiliteit in zon, batterij of proces waarde krijgt op de energiemarkt.
+- [Datacenters en netcongestie](https://olivaenergy.nl/artikel-datacenters-netcongestie.html): Waar het piekprobleem op het net echt zit.
+- [Stedelijke groei en het stroomnet](https://olivaenergy.nl/artikel-stedelijke-groei-energie.html): Waarom nieuwe wijken en bedrijventerreinen op netcapaciteit stuiten.
+- [Terugkerende omzet voor installateurs](https://olivaenergy.nl/artikel-recurring-omzet.html): Energiemonitoring en sturing als doorlopende dienst.
+- [Alle artikelen](https://olivaenergy.nl/kennisbank.html)
 
 ## Optioneel
 
-- [Privacybeleid](https://www.olivaenergy.nl/privacy.html)
+- [Privacybeleid](https://olivaenergy.nl/privacy.html)

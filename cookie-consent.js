@@ -1,7 +1,24 @@
 (function () {
   var KEY = 'oliva_cookie_consent';
 
+  // Paginasoort uit de bestandsnaam, voor rapporten per soort pagina
+  function paginatype() {
+    if (document.querySelector('meta[name="robots"][content*="noindex"]')) return 'overig';
+    var f = location.pathname.split('/').pop().replace('.html', '') || 'index';
+    if (f === 'index') return 'home';
+    if (f.indexOf('project-') === 0) return 'project';
+    if (f.indexOf('artikel-') === 0 || f === 'kennisbank' || f === 'flexibiliteit') return 'kennisbank';
+    if (f === 'beton') return 'sector';
+    if (f === 'voor-installateurs') return 'partners';
+    return 'overig';
+  }
+
   function loadTracking() {
+    window.dataLayer = window.dataLayer || [];
+    // Toestemmingsmodus v2: de bezoeker gaf toestemming voor analytische cookies, niet voor advertentiecookies
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    window.dataLayer.push({ taal: document.documentElement.lang || 'nl', paginatype: paginatype() });
     (function (w, d, s, l, i) {
       w[l] = w[l] || [];
       w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
