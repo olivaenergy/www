@@ -6,20 +6,20 @@
   <title>Oliva Energy | Optimointia mittarin takana, vaihe vaiheelta</title>
   <meta name="description" content="Oliva saa sähköliittymästäsi kaiken irti: ohjaamme tuotantoa, kulutusta ja verkkoon syöttöä yhtenä järjestelmänä. Pyydä maksuton laskelma hankkeestasi.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://www.olivaenergy.nl/fi/">
-  <link rel="alternate" hreflang="nl" href="https://www.olivaenergy.nl/">
-  <link rel="alternate" hreflang="en" href="https://www.olivaenergy.nl/en/">
-  <link rel="alternate" hreflang="de" href="https://www.olivaenergy.nl/de/">
-  <link rel="alternate" hreflang="fr" href="https://www.olivaenergy.nl/fr/">
-  <link rel="alternate" hreflang="fi" href="https://www.olivaenergy.nl/fi/">
-  <link rel="alternate" hreflang="x-default" href="https://www.olivaenergy.nl/">
+  <link rel="canonical" href="https://olivaenergy.nl/fi/">
+  <link rel="alternate" hreflang="nl" href="https://olivaenergy.nl/">
+  <link rel="alternate" hreflang="en" href="https://olivaenergy.nl/en/">
+  <link rel="alternate" hreflang="de" href="https://olivaenergy.nl/de/">
+  <link rel="alternate" hreflang="fr" href="https://olivaenergy.nl/fr/">
+  <link rel="alternate" hreflang="fi" href="https://olivaenergy.nl/fi/">
+  <link rel="alternate" hreflang="x-default" href="https://olivaenergy.nl/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.olivaenergy.nl/fi/">
+  <meta property="og:url" content="https://olivaenergy.nl/fi/">
   <meta property="og:title" content="Oliva Energy | Optimointia mittarin takana, vaihe vaiheelta">
   <meta property="og:description" content="Ohjaamme tuotantoa, kulutusta ja verkkoon syöttöä yhtenä järjestelmänä siinä liittymässä, joka sinulla jo on.">
   <meta property="og:locale" content="fi_FI">
   <meta property="og:site_name" content="Oliva Energy">
-  <meta property="og:image" content="https://www.olivaenergy.nl/og/fi/index.jpg">
+  <meta property="og:image" content="https://olivaenergy.nl/og/fi/index.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
   <meta property="og:image:alt" content="Optimointia mittarin takana, vaihe vaiheelta">
@@ -33,17 +33,17 @@
   <link rel="preload" href="../fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../project-pekso-zonnepanelen.jpg" as="image">
-  <script src="../cookie-consent.js?v=2026120308" defer></script>
+  <script src="../cookie-consent.js?v=2026120313" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://www.olivaenergy.nl/fi/#organisatie",
+    "@id": "https://olivaenergy.nl/fi/#organisatie",
     "name": "Oliva Energy",
     "legalName": "Oliva Energy B.V.",
-    "url": "https://www.olivaenergy.nl/fi/",
-    "logo": "https://www.olivaenergy.nl/oliva-logo.png",
-    "image": "https://www.olivaenergy.nl/Team_oprichters.jpg",
+    "url": "https://olivaenergy.nl/fi/",
+    "logo": "https://olivaenergy.nl/oliva-logo.png",
+    "image": "https://olivaenergy.nl/Team_oprichters.jpg",
     "description": "Oliva optimoi mittarin takana järjestelmälähtöisesti. Pääliittymästä käsin ohjaamme aurinkoa, akkuja, latauspisteitä, lämpöpumppuja, jäähdytystä ja prosesseja yhtenä järjestelmänä nykyisen sähköliittymän sisällä.",
     "slogan": "Optimointia mittarin takana, vaihe vaiheelta.",
     "foundingDate": "2023",
@@ -126,7 +126,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../site.css?v=2026120308">
+  <link rel="stylesheet" href="../site.css?v=2026120313">
 </head>
 <body>
 <a class="skip" href="#inhoud">Siirry sisältöön</a>
@@ -516,6 +516,9 @@
         body: JSON.stringify(Object.fromEntries(new FormData(form)))
       }).then(function (r) { return r.json(); }).then(function (json) {
         if (!json.success) throw new Error('mislukt');
+        var gekozen = form.querySelector('input[name="doel"]:checked');
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'aanvraag_verstuurd', aanvraag_doel: { 'doel-1': 'lagere_rekening', 'doel-2': 'stappenplan', 'doel-3': 'urgent' }[gekozen && gekozen.id] || 'onbekend', taal: document.documentElement.lang });
         form.hidden = true;
         bedankt.hidden = false;
         bedankt.focus();
